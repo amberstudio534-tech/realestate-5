@@ -1,0 +1,1083 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steven Moody - The #1 Exclusive Buyer's Agent</title>
+  <meta name="description" content="Steven Moody — the #1 exclusive buyer's agent on Kauai, the Big Island, and Maui. 30+ years of local expertise representing buyers across all three Hawaiian islands." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Steven Moody — The #1 Exclusive Buyer's Agent" />
+  <meta property="og:description" content="30+ years representing buyers on Kauai, the Big Island, and Maui. Find your next Hawaii home with a true exclusive buyer's agent." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:url" content="https://realestate-5.vercel.app" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Steven Moody — The #1 Exclusive Buyer's Agent" />
+  <meta name="twitter:description" content="Find your next Hawaii home with a true exclusive buyer's agent across Kauai, the Big Island, and Maui." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Steven Moody","description":"Exclusive buyer's agent serving Kauai, the Big Island, and Maui.","telephone":"+18086348108","email":"stevenmoodyrealtor1@gmail.com","areaServed":["Kauai","Big Island","Maui"],"address":{"@type":"PostalAddress","streetAddress":"3965 Kalakaua Pl","addressLocality":"Princeville","addressRegion":"HI","postalCode":"96722","addressCountry":"US"},"url":"https://realestate-5.vercel.app"}
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Antic Didone"', 'Georgia', 'serif'],
+            sans: ['Urbanist', 'system-ui', 'sans-serif'],
+          },
+          keyframes: {
+            marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
+          },
+          animation: {
+            marquee: 'marquee 30s linear infinite',
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-white antialiased overflow-x-hidden max-w-full [-webkit-tap-highlight-color:transparent]">
+
+  <!-- ===== Hero (full screen) with overlaid header ===== -->
+  <section id="home" class="relative h-screen min-h-[640px] w-full overflow-hidden">
+    <!-- Background image -->
+    <div class="absolute inset-0 bg-cover bg-center"
+         style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80')"></div>
+    <!-- Subtle darkening for text legibility -->
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/25 to-black/60"></div>
+
+    <!-- ===== Header / Nav (transparent, overlaid) ===== -->
+    <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-colors duration-300">
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <a href="#" class="flex flex-col items-center leading-none select-none">
+            <svg class="w-8 h-5 mb-1 text-teal-400" viewBox="0 0 64 40" fill="currentColor" aria-hidden="true">
+              <path d="M30 38c0-9 1-18 3-26-5 3-9 7-12 12 4-1 7-1 9 0-6 2-11 6-15 12 6-3 11-4 15-3-2 2-3 4-4 6 3-3 7-5 11-6-1 2-2 4-2 5h2c0-10 2-20 6-29-4 2-8 5-11 9 3-1 5-1 7 0-4 2-8 5-11 9 4-2 8-3 11-2z"/>
+            </svg>
+            <span class="font-semibold tracking-[0.18em] text-lg">STEVEN MOODY</span>
+            <span class="text-[8px] tracking-[0.35em] text-white/70 mt-0.5">EXCLUSIVE BUYERS AGENT</span>
+          </a>
+
+          <!-- Right-aligned nav + icons -->
+          <div class="flex items-center gap-10">
+          <!-- Nav -->
+          <nav class="hidden md:flex items-center gap-10 text-[13px] font-bold tracking-[0.15em]">
+            <a href="#home" class="hover:text-teal-300 transition">HOME</a>
+            <a href="#properties" class="hover:text-teal-300 transition">SEARCH</a>
+            <a href="#testimonials" class="hover:text-teal-300 transition">TESTIMONIALS</a>
+            <a href="#meet-steven" class="hover:text-teal-300 transition">MEET STEVEN</a>
+          </nav>
+
+          <!-- Icons -->
+          <div class="hidden md:flex items-center gap-5">
+            <a href="mailto:stevenmoodyrealtor1@gmail.com" aria-label="Email" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 8v8a2 2 0 002 2h14a2 2 0 002-2V8M3 8a2 2 0 012-2h14a2 2 0 012 2"/></svg>
+            </a>
+            <a href="tel:8086348108" aria-label="Phone" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Account" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"/></svg>
+            </a>
+            <a href="#" aria-label="Share" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z"/></svg>
+            </a>
+          </div>
+
+          <!-- Hamburger (mobile only) -->
+          <button id="menuBtn" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false"
+                  class="md:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 text-white hover:text-teal-300 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+          </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Mobile menu panel ===== -->
+      <div id="mobileMenu" class="md:hidden hidden absolute top-20 inset-x-0 bg-black/90 backdrop-blur-sm border-t border-white/10 transition-opacity duration-200">
+        <nav class="flex flex-col px-6 py-2 text-sm font-bold tracking-[0.15em]">
+          <a href="#home" class="py-4 border-b border-white/10 hover:text-teal-300 transition">HOME</a>
+          <a href="#properties" class="py-4 border-b border-white/10 hover:text-teal-300 transition">SEARCH</a>
+          <a href="#testimonials" class="py-4 border-b border-white/10 hover:text-teal-300 transition">TESTIMONIALS</a>
+          <a href="#meet-steven" class="py-4 border-b border-white/10 hover:text-teal-300 transition">MEET STEVEN</a>
+          <div class="flex items-center gap-7 py-5">
+            <a href="mailto:stevenmoodyrealtor1@gmail.com" aria-label="Email" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 8v8a2 2 0 002 2h14a2 2 0 002-2V8M3 8a2 2 0 012-2h14a2 2 0 012 2"/></svg>
+            </a>
+            <a href="tel:8086348108" aria-label="Phone" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Account" class="hover:text-teal-300 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"/></svg>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===== Hero title + search ===== -->
+    <div class="relative z-10 h-full flex flex-col items-center justify-center text-center px-4">
+      <h1 class="font-serif font-normal tracking-[0.06em] text-[clamp(2.25rem,8vw,6.5rem)] leading-[1.05] drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+        STEVEN MOODY
+      </h1>
+      <p class="mt-2 text-sm sm:text-base tracking-[0.25em] text-white/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)]">
+        The #1 Exclusive Buyer's Agent
+      </p>
+
+      <!-- Search widget -->
+      <div class="mt-8 sm:mt-10 w-full max-w-3xl text-left">
+        <!-- Tabs -->
+        <div role="tablist" class="flex items-center flex-wrap gap-x-4 gap-y-2 sm:gap-x-9 px-1 mb-4 text-xs sm:text-sm font-semibold tracking-[0.12em] drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">
+          <button role="tab" aria-selected="true"
+                  class="relative pb-2 text-white after:absolute after:left-0 after:-bottom-px after:h-[2px] after:w-7 after:bg-white">
+            BUY
+          </button>
+          <button role="tab" aria-selected="false" class="pb-2 text-white/90 hover:text-white transition">RENT</button>
+          <button role="tab" aria-selected="false" class="pb-2 text-white/90 hover:text-white transition">SELL</button>
+          <button role="tab" aria-selected="false" class="pb-2 text-white/90 hover:text-white transition">HOME VALUE</button>
+        </div>
+
+        <!-- Pill search bar -->
+        <form class="flex items-center bg-white rounded-full shadow-xl shadow-black/20 p-2 pl-5 sm:pl-6">
+          <input type="text" name="q" placeholder="Search address or city"
+                 class="flex-1 min-w-0 bg-transparent text-slate-800 placeholder-slate-500 text-sm sm:text-lg py-2.5 focus:outline-none" />
+          <button type="submit"
+                  class="shrink-0 bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-semibold tracking-[0.15em] sm:tracking-[0.2em] px-5 sm:px-9 py-3 sm:py-3.5 rounded-full transition">
+            SEARCH
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services / How Can We Help ===== -->
+  <section class="bg-white text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+      <div class="text-center">
+        <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">WHAT WE DO</p>
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-3">HOW CAN WE HELP</h2>
+        <span class="block w-12 h-px bg-teal-700/40 mx-auto mt-5"></span>
+        <p class="mt-5 text-base sm:text-lg tracking-[0.04em] text-slate-600">Explore our services and what we do</p>
+      </div>
+
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Home Search -->
+        <a href="#" class="group relative block overflow-hidden rounded-xl shadow-sm hover:shadow-2xl transition-all duration-300">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+               alt="Home Search" class="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <h3 class="font-serif text-2xl sm:text-3xl tracking-[0.06em] text-white">HOME SEARCH</h3>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.25em] text-white/85 group-hover:text-white transition">
+              LEARN MORE
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <!-- Home Valuation -->
+        <a href="#" class="group relative block overflow-hidden rounded-xl shadow-sm hover:shadow-2xl transition-all duration-300">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80"
+               alt="Home Valuation" class="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <h3 class="font-serif text-2xl sm:text-3xl tracking-[0.06em] text-white">HOME VALUATION</h3>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.25em] text-white/85 group-hover:text-white transition">
+              LEARN MORE
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <!-- Contact Us -->
+        <a href="#" class="group relative block overflow-hidden rounded-xl shadow-sm hover:shadow-2xl transition-all duration-300">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+               alt="Contact Us" class="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-7">
+            <h3 class="font-serif text-2xl sm:text-3xl tracking-[0.06em] text-white">CONTACT US</h3>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.25em] text-white/85 group-hover:text-white transition">
+              LEARN MORE
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Logo Marquee ===== -->
+  <section class="bg-teal-700 py-20">
+    <div class="marquee-track group relative overflow-hidden">
+      <div class="animate-marquee group-hover:[animation-play-state:paused] flex w-max items-center gap-12">
+        <!-- Set 1 -->
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-2xl font-bold tracking-tight">zillow</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-lg font-bold">realtor<span class="font-normal">.com</span></span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-extrabold tracking-wide">RE/MAX</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif text-sm tracking-[0.2em] leading-tight text-center">COLDWELL<br>BANKER</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif italic text-xl">Sotheby's</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-bold tracking-wide">REDFIN</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-bold">Trulia</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif text-sm tracking-[0.25em]">HAWAII LIFE</span></div>
+        <!-- Set 2 (duplicate for seamless loop) -->
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-2xl font-bold tracking-tight">zillow</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-lg font-bold">realtor<span class="font-normal">.com</span></span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-extrabold tracking-wide">RE/MAX</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif text-sm tracking-[0.2em] leading-tight text-center">COLDWELL<br>BANKER</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif italic text-xl">Sotheby's</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-bold tracking-wide">REDFIN</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="text-xl font-bold">Trulia</span></div>
+        <div class="shrink-0 grid place-items-center w-44 h-20 text-white/70 hover:text-white transition"><span class="font-serif text-sm tracking-[0.25em]">HAWAII LIFE</span></div>
+      </div>
+      <div class="pointer-events-none absolute inset-y-0 left-0 w-20 sm:w-32 bg-gradient-to-r from-teal-700 to-transparent"></div>
+      <div class="pointer-events-none absolute inset-y-0 right-0 w-20 sm:w-32 bg-gradient-to-l from-teal-700 to-transparent"></div>
+    </div>
+  </section>
+
+  <!-- ===== About / Content Block ===== -->
+  <section class="bg-white text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
+      <div class="md:order-2">
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">LOCAL EXPERTISE, PERSONALIZED SERVICE</h2>
+        <div class="mt-6 space-y-4 text-base sm:text-lg leading-8 text-slate-700">
+          <p>With deep roots across Kauai, the Big Island, and Maui — and decades of market experience — we guide buyers through every step with clarity and confidence.</p>
+          <p>From first search to final closing, you get honest advice, sharp negotiation, and a personalized approach built entirely around your goals.</p>
+        </div>
+        <div class="mt-8 grid grid-cols-3 gap-4 max-w-md border-t border-slate-100 pt-7">
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-teal-700">30+</p>
+            <p class="mt-1 text-[11px] font-semibold tracking-[0.15em] text-slate-500">YEARS</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-teal-700">3</p>
+            <p class="mt-1 text-[11px] font-semibold tracking-[0.15em] text-slate-500">ISLANDS</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-teal-700">Top&nbsp;2</p>
+            <p class="mt-1 text-[11px] font-semibold tracking-[0.15em] text-slate-500">BUYER AGENT</p>
+          </div>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#" class="border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white text-xs font-semibold tracking-[0.15em] px-7 py-3 transition">LEARN MORE</a>
+          <a href="#" class="bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-7 py-3 transition">CONTACT US</a>
+        </div>
+      </div>
+      <div class="relative md:order-1">
+        <div class="absolute -bottom-5 -left-5 w-2/3 h-2/3 border-2 border-teal-700/30 -z-0 hidden md:block"></div>
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+             alt="Local expertise" class="relative w-full h-80 sm:h-[460px] md:h-[520px] object-cover shadow-lg" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Areas of Expertise ===== -->
+  <section class="bg-white text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 text-center">
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">
+        KAUAI &nbsp;-&nbsp; BIG ISLAND &nbsp;-&nbsp; MAUI
+      </h2>
+      <p class="mt-6 text-sm text-slate-800">
+        There is no substitute for knowledge, experience, and proven results.
+      </p>
+      <p class="mt-3 text-sm text-slate-800">
+        Explore our featured properties and areas of expertise below.
+      </p>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Kauai -->
+        <a href="#" class="group relative block overflow-hidden">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1542259009477-d625272157b7?auto=format&fit=crop&w=800&q=80"
+               alt="Kauai" class="h-72 sm:h-80 md:h-[28rem] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition"></div>
+          <span class="absolute inset-0 flex items-center justify-center font-serif text-3xl tracking-[0.1em] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+            KAUAI
+          </span>
+        </a>
+        <!-- Big Island -->
+        <a href="#" class="group relative block overflow-hidden">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1505852679233-d9fd70aff56d?auto=format&fit=crop&w=800&q=80"
+               alt="Big Island" class="h-72 sm:h-80 md:h-[28rem] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition"></div>
+          <span class="absolute inset-0 flex items-center justify-center font-serif text-3xl tracking-[0.1em] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+            BIG ISLAND
+          </span>
+        </a>
+        <!-- Maui -->
+        <a href="#" class="group relative block overflow-hidden">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1483168527879-c66136b56105?auto=format&fit=crop&w=800&q=80"
+               alt="Maui" class="h-72 sm:h-80 md:h-[28rem] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition"></div>
+          <span class="absolute inset-0 flex items-center justify-center font-serif text-3xl tracking-[0.1em] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+            MAUI
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Meet Steven ===== -->
+  <section id="meet-steven" class="bg-white text-slate-800 py-20 scroll-mt-[5.5rem]">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80"
+           alt="Steven Moody" class="w-full h-80 sm:h-[460px] md:h-[560px] object-cover" />
+      <div>
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">MEET STEVEN</h2>
+        <div class="mt-6 space-y-4 text-[16px] leading-6 text-slate-700">
+          <p>Steve has been a member of the Kauai Board of Realtors for over 30 years and is in the top 2 agents in number of closed transactions exclusively representing Buyers. Steve has also been actively representing Buyers on the Big Island for the last 20 years and Maui for over 10 years. Being an exclusive Buyer's Broker allows Steve to actively work on all 3 islands.</p>
+          <p>Doing business as a Buyer's Broker on Kauai, The Big Island and Maui gives Steve the ability to provide a much broader range of potential properties to his clients. Please take time to read his testimonials for examples of the advantages of having an agent providing potential properties on more than one part of one island, as is the case with most Real Estate Agents.</p>
+          <p>Kauai, the Big Island and Maui each have divergent properties and neighborhoods. Steve can assist a potential buyer to find the right property that fits their client profile based on his years of experience on all 3 islands. Often Steve finds the property that fits a clients needs on an island that the client had not been considering. Again check out his testimonials.</p>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#" class="border border-teal-700 text-teal-700 hover:bg-teal-700 hover:text-white text-xs font-semibold tracking-[0.15em] px-7 py-3 transition">LET'S CONNECT</a>
+          <a href="#" class="bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-7 py-3 transition">READ MORE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How It Works ===== -->
+  <section class="bg-white text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 text-center">
+      <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">THE PROCESS</p>
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-2">HOW IT WORKS</h2>
+      <p class="mt-5 max-w-2xl mx-auto text-base sm:text-lg text-slate-600">A simple, proven path to finding and securing the right property across Kauai, the Big Island, and Maui.</p>
+
+      <div class="relative mt-14">
+        <div class="hidden lg:block absolute top-8 left-[12.5%] right-[12.5%] h-px bg-teal-700/20"></div>
+        <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="group flex flex-col items-center">
+          <span class="grid place-items-center w-16 h-16 rounded-full bg-teal-700 text-white font-serif text-xl ring-4 ring-white shadow-lg shadow-teal-700/20 transition-transform duration-300 group-hover:scale-110">01</span>
+          <h3 class="font-serif text-2xl text-slate-900 mt-5">Consultation</h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-600">We learn your goals, budget, and ideal islands to build a tailored search plan.</p>
+        </div>
+        <div class="group flex flex-col items-center">
+          <span class="grid place-items-center w-16 h-16 rounded-full bg-teal-700 text-white font-serif text-xl ring-4 ring-white shadow-lg shadow-teal-700/20 transition-transform duration-300 group-hover:scale-110">02</span>
+          <h3 class="font-serif text-2xl text-slate-900 mt-5">Property Search</h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-600">As an exclusive buyer's agent, Steven surfaces the best-fit listings on all three islands.</p>
+        </div>
+        <div class="group flex flex-col items-center">
+          <span class="grid place-items-center w-16 h-16 rounded-full bg-teal-700 text-white font-serif text-xl ring-4 ring-white shadow-lg shadow-teal-700/20 transition-transform duration-300 group-hover:scale-110">03</span>
+          <h3 class="font-serif text-2xl text-slate-900 mt-5">Tours &amp; Offers</h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-600">Tour shortlisted homes and submit a strong, well-positioned offer with expert guidance.</p>
+        </div>
+        <div class="group flex flex-col items-center">
+          <span class="grid place-items-center w-16 h-16 rounded-full bg-teal-700 text-white font-serif text-xl ring-4 ring-white shadow-lg shadow-teal-700/20 transition-transform duration-300 group-hover:scale-110">04</span>
+          <h3 class="font-serif text-2xl text-slate-900 mt-5">Close &amp; Keys</h3>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-600">We manage inspections, paperwork, and closing so you get the keys with confidence.</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section id="testimonials" class="relative text-white py-20 scroll-mt-[5.5rem]">
+    <div class="absolute inset-0 bg-cover bg-center"
+         style="background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1920&q=80')"></div>
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-[1.25fr_1fr] gap-10 items-start">
+      <div class="md:text-right">
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em]">TESTIMONIALS</h2>
+        <div class="mt-6 flex items-center md:justify-end text-xs font-semibold tracking-[0.15em]">
+          <button id="tPrev" class="hover:text-teal-300 transition pr-4">PREVIOUS</button>
+          <span class="h-4 w-px bg-white/50"></span>
+          <button id="tNext" class="hover:text-teal-300 transition pl-4">NEXT</button>
+        </div>
+      </div>
+      <div class="md:border-l md:border-white/50 md:pl-12">
+        <p id="tQuote" class="text-sm leading-relaxed italic text-white/90">
+          My wife and I had thought about moving to Hawaii for many years. We made trips to the Big Island and Kauai on searches but were always disappointed in what we could find for what we could afford. We had given up. However, Steven kept us in mind and would occasionally send us listings concentrating on the big island. My wife would always reject them as not enough of an improvement to justify the move. One evening I opened my email just to satisfy my boredom and low and behold viewed a video of a property that took my breath away. My wife loved it. But, I thought it was too good to be true. I thought there must be a catch. I contacted Steven about flying out to look at it. He said the property was newly listed and would sell quickly. He urged me to make an offer sight unseen.
+        </p>
+        <p id="tAuthor" class="mt-5 text-sm font-semibold italic text-teal-300">– Ben &amp; Kayleeta</p>
+        <a href="#" class="inline-block mt-6 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-8 py-3 transition">VIEW ALL</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Featured Properties ===== -->
+  <section id="properties" class="bg-white text-slate-800 py-20 scroll-mt-[5.5rem]">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 text-center">
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">FEATURED PROPERTIES</h2>
+      <p class="mt-5 max-w-3xl mx-auto text-[13px] text-slate-800">
+        Steve updates the Real Estate market on Kauai, The Big Island and Maui daily and selects properties to be featured. These properties represent the wide variety of quality properties available on the 3 islands. Please give Steve a call if you would like additional information on any of these properties.
+      </p>
+
+      <div class="relative mt-12 md:px-16">
+        <div id="propTrack" class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <!-- card -->
+          <article class="snap-start shrink-0 basis-[85%] sm:basis-[calc(50%-0.75rem)] lg:basis-[calc(33.333%-1rem)] bg-white shadow-sm text-left">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=700&q=80" alt="" class="h-60 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-2xl font-semibold text-slate-900">$1,995,000</p>
+              <div class="mt-3 flex items-center flex-wrap gap-x-2 gap-y-1 text-xs text-slate-700">
+                <span><strong class="text-slate-700">4</strong> Beds</span><span class="text-slate-300">&middot;</span>
+                <span><strong class="text-slate-700">4</strong> Baths</span><span class="text-slate-300">&middot;</span>
+                <span><strong class="text-slate-700">723010</strong> MLS</span><span class="text-slate-300">&middot;</span>
+                <span>...</span>
+              </div>
+              <p class="mt-4 text-[13px] leading-relaxed text-slate-800">Breathtaking, amazing spectacular, soaring views! High...</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-[11px] tracking-wide text-teal-700">98-1528 Waipio Valley Rd, Honokaa</span>
+                <button aria-label="Save" class="text-slate-400 hover:text-teal-700 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="snap-start shrink-0 basis-[85%] sm:basis-[calc(50%-0.75rem)] lg:basis-[calc(33.333%-1rem)] bg-white shadow-sm text-left">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80" alt="" class="h-60 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-2xl font-semibold text-slate-900">$680,000</p>
+              <div class="mt-3 flex items-center flex-wrap gap-x-2 gap-y-1 text-xs text-slate-700">
+                <span><strong class="text-slate-700">3</strong> Beds</span><span class="text-slate-300">&middot;</span>
+                <span><strong class="text-slate-700">3</strong> Baths</span><span class="text-slate-300">&middot;</span>
+                <span><strong class="text-slate-700">724721</strong> MLS</span><span class="text-slate-300">&middot;</span>
+                <span>...</span>
+              </div>
+              <p class="mt-4 text-[13px] leading-relaxed text-slate-800">Discover the beauty and privacy of Kalopa Mauka on thi...</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-[11px] tracking-wide text-teal-700">44-2150 Pahaakaani Rd, Honokaa</span>
+                <button aria-label="Save" class="text-slate-400 hover:text-teal-700 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="snap-start shrink-0 basis-[85%] sm:basis-[calc(50%-0.75rem)] lg:basis-[calc(33.333%-1rem)] bg-white shadow-sm text-left">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=700&q=80" alt="" class="h-60 w-full object-cover" />
+            <div class="p-6">
+              <p class="text-2xl font-semibold text-slate-900">$515,000</p>
+              <div class="mt-3 flex items-center flex-wrap gap-x-2 gap-y-1 text-xs text-slate-700">
+                <span><strong class="text-slate-700">724539</strong> MLS</span><span class="text-slate-300">&middot;</span>
+                <span>(Fee Simple) Tenure</span><span class="text-slate-300">&middot;</span>
+                <span>...</span>
+              </div>
+              <p class="mt-4 text-[13px] leading-relaxed text-slate-800">A sweet 5 acre parcel surrounded by beautiful eucalyptu...</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-[11px] tracking-wide text-teal-700">Honokaa</span>
+                <button aria-label="Save" class="text-slate-400 hover:text-teal-700 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <button id="propPrev" class="hidden md:grid place-items-center absolute left-0 top-[7.5rem] -translate-y-1/2 z-10 w-11 h-11 bg-white rounded-full shadow-md text-slate-700 hover:text-teal-700 transition" aria-label="Previous">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+        </button>
+        <button id="propNext" class="hidden md:grid place-items-center absolute right-0 top-[7.5rem] -translate-y-1/2 z-10 w-11 h-11 bg-white rounded-full shadow-md text-slate-700 hover:text-teal-700 transition" aria-label="Next">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        </button>
+      </div>
+
+      <div class="mt-8 flex justify-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-teal-700"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+        <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+      </div>
+
+      <a href="#" class="inline-block mt-8 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-8 py-3 transition">START YOUR SEARCH</a>
+    </div>
+  </section>
+
+  <!-- ===== Home Valuation ===== -->
+  <section class="bg-slate-50 text-slate-800 py-20">
+    <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center">
+      <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">FREE VALUATION</p>
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-3">WHAT'S YOUR HOME WORTH?</h2>
+      <span class="block w-12 h-px bg-teal-700/40 mx-auto mt-5"></span>
+      <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate-600">
+        Get a free, no-obligation home valuation from a local expert. Enter your address to see your property and what it could sell for in today's market.
+      </p>
+      <form class="mt-9 flex items-center bg-white rounded-full shadow-xl shadow-black/10 p-2 pl-4 sm:pl-6">
+        <svg class="hidden sm:block w-5 h-5 shrink-0 text-teal-700 mr-3" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+        <input type="text" name="address" placeholder="Enter your home address"
+               class="flex-1 min-w-0 bg-transparent text-slate-800 placeholder-slate-500 text-sm sm:text-lg py-2.5 pl-2 sm:pl-0 focus:outline-none" />
+        <button type="submit"
+                class="shrink-0 bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-semibold tracking-[0.12em] sm:tracking-[0.15em] px-4 sm:px-9 py-3 sm:py-3.5 rounded-full transition">
+          GET VALUATION
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Areas of Expertise / Neighborhoods ===== -->
+  <section class="bg-white text-slate-800">
+    <div class="text-center px-6 lg:px-8 pt-20 pb-10">
+      <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">NEIGHBORHOODS</p>
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-2">AREAS OF EXPERTISE</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-0">
+      <!-- tiles -->
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1542259009477-d625272157b7?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">HAMAKUA BIG ISLAND</span>
+      </a>
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1483168527879-c66136b56105?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">SOUTH MAUI</span>
+      </a>
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1505852679233-d9fd70aff56d?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">WEST MAUI</span>
+      </a>
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">KOHALA COAST BIG ISLAND</span>
+      </a>
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">POIPU SOUTH SHORE KAUAI</span>
+      </a>
+      <a href="#" class="group relative block overflow-hidden">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80" class="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="">
+        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition"></div>
+        <span class="absolute inset-0 flex items-center justify-center text-white text-lg tracking-[0.12em] drop-shadow">NORTH SHORE KAUAI</span>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ===== Mortgage Calculator ===== -->
+  <section class="bg-slate-50 text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
+      <div>
+        <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">PLAN AHEAD</p>
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-2">MORTGAGE CALCULATOR</h2>
+        <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate-600">
+          Estimate your monthly principal and interest payment. Adjust the price, down payment, rate, and term to see what fits your budget. For an exact quote, connect with a local lender.
+        </p>
+      </div>
+
+      <div class="bg-white shadow-lg ring-1 ring-slate-100 p-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <label class="block">
+            <span class="text-xs font-semibold tracking-[0.1em] text-slate-600">HOME PRICE ($)</span>
+            <input id="mc-price" type="number" value="800000" class="mt-2 w-full border border-slate-300 px-4 py-3 text-slate-800 text-sm focus:outline-none focus:border-teal-600 transition" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-semibold tracking-[0.1em] text-slate-600">DOWN PAYMENT ($)</span>
+            <input id="mc-down" type="number" value="160000" class="mt-2 w-full border border-slate-300 px-4 py-3 text-slate-800 text-sm focus:outline-none focus:border-teal-600 transition" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-semibold tracking-[0.1em] text-slate-600">INTEREST RATE (%)</span>
+            <input id="mc-rate" type="number" step="0.1" value="6.5" class="mt-2 w-full border border-slate-300 px-4 py-3 text-slate-800 text-sm focus:outline-none focus:border-teal-600 transition" />
+          </label>
+          <label class="block">
+            <span class="text-xs font-semibold tracking-[0.1em] text-slate-600">LOAN TERM (YEARS)</span>
+            <input id="mc-term" type="number" value="30" class="mt-2 w-full border border-slate-300 px-4 py-3 text-slate-800 text-sm focus:outline-none focus:border-teal-600 transition" />
+          </label>
+        </div>
+        <div class="mt-7 flex items-center justify-between bg-teal-700 text-white px-5 py-4">
+          <span class="text-xs font-semibold tracking-[0.15em] text-white/80">EST. MONTHLY PAYMENT</span>
+          <span id="mc-result" class="font-serif text-3xl">$0</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work With (CTA) ===== -->
+  <section class="relative">
+    <div class="absolute inset-0 bg-cover bg-center"
+         style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80')"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+    <div class="relative max-w-[1280px] mx-auto px-6 lg:px-8 py-20 flex justify-center">
+      <div class="bg-white/85 backdrop-blur-sm max-w-xl w-full text-center px-8 sm:px-14 py-14">
+        <p class="text-[11px] font-semibold tracking-[0.3em] text-slate-700">WORK WITH US</p>
+        <span class="block w-10 h-px bg-slate-400 mx-auto mt-3 mb-6"></span>
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">LET'S FIND YOUR NEXT HOME</h2>
+        <p class="mt-6 text-base sm:text-lg leading-relaxed text-slate-600">
+          Whether you're buying or selling, our team brings local expertise and a client-first approach to every step of your real estate journey.
+        </p>
+        <a href="#" class="inline-block mt-8 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-9 py-3.5 transition">
+          CONTACT US
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQs ===== -->
+  <section class="bg-white text-slate-800 py-20">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-[0.85fr_1.15fr] gap-10 md:gap-16 items-start">
+      <div class="md:sticky md:top-28">
+        <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900">FREQUENTLY ASKED QUESTIONS</h2>
+        <p class="mt-6 text-base sm:text-lg leading-relaxed text-slate-600">
+          Everything you need to know about working with an exclusive buyer's agent. Can't find your answer? Reach out and Steven will be happy to help.
+        </p>
+        <a href="#contact" class="inline-block mt-7 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.15em] px-8 py-3.5 transition">
+          CONTACT STEVEN
+        </a>
+      </div>
+
+      <div class="divide-y divide-slate-200 border-y border-slate-200">
+        <div>
+          <button data-faq aria-expanded="false" class="w-full flex items-center justify-between gap-4 py-5 text-left">
+            <span class="font-semibold text-slate-900 text-base sm:text-lg">What is an exclusive buyer's agent?</span>
+            <svg data-faq-icon class="w-5 h-5 shrink-0 text-teal-700 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          </button>
+          <div class="hidden pb-5 text-base leading-relaxed text-slate-600">An exclusive buyer's agent represents only buyers — never sellers — so there is no conflict of interest. Steven works solely in your interest to find and negotiate the right property.</div>
+        </div>
+        <div>
+          <button data-faq aria-expanded="false" class="w-full flex items-center justify-between gap-4 py-5 text-left">
+            <span class="font-semibold text-slate-900 text-base sm:text-lg">Which islands do you cover?</span>
+            <svg data-faq-icon class="w-5 h-5 shrink-0 text-teal-700 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          </button>
+          <div class="hidden pb-5 text-base leading-relaxed text-slate-600">Steven actively represents buyers on Kauai, the Big Island, and Maui, giving you a much broader range of properties across all three islands.</div>
+        </div>
+        <div>
+          <button data-faq aria-expanded="false" class="w-full flex items-center justify-between gap-4 py-5 text-left">
+            <span class="font-semibold text-slate-900 text-base sm:text-lg">How much does it cost to work with a buyer's agent?</span>
+            <svg data-faq-icon class="w-5 h-5 shrink-0 text-teal-700 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          </button>
+          <div class="hidden pb-5 text-base leading-relaxed text-slate-600">In most transactions the buyer's agent commission is paid through the sale. Reach out for a clear, no-obligation explanation of how it works for your situation.</div>
+        </div>
+        <div>
+          <button data-faq aria-expanded="false" class="w-full flex items-center justify-between gap-4 py-5 text-left">
+            <span class="font-semibold text-slate-900 text-base sm:text-lg">How do I start my home search?</span>
+            <svg data-faq-icon class="w-5 h-5 shrink-0 text-teal-700 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          </button>
+          <div class="hidden pb-5 text-base leading-relaxed text-slate-600">Just use the search bar at the top of the page or contact Steven directly — he'll set up a tailored search based on your goals and budget.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="bg-white text-slate-800 py-20 scroll-mt-[5.5rem]">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 overflow-hidden shadow-sm">
+
+        <!-- Left: image with contact text overlay -->
+        <div class="relative min-h-[340px] md:min-h-full">
+          <div class="absolute inset-0 bg-cover bg-center"
+               style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80')"></div>
+          <div class="absolute inset-0 bg-teal-900/70"></div>
+          <div class="relative h-full flex flex-col justify-center p-8 sm:p-12 text-white">
+            <p class="text-[11px] tracking-[0.3em] text-white/70">GET IN TOUCH</p>
+            <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-white mt-2">CONTACT STEVEN</h2>
+            <p class="mt-5 text-base sm:text-lg leading-relaxed text-white/80">
+              Ready to find your next home on Kauai, the Big Island, or Maui? Send a message and Steven will get back to you personally.
+            </p>
+            <ul class="mt-7 space-y-4 text-sm">
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                <a href="tel:8086348108" class="hover:text-white/80">808 634 8108</a>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 8v8a2 2 0 002 2h14a2 2 0 002-2V8M3 8a2 2 0 012-2h14a2 2 0 012 2"/></svg>
+                <a href="mailto:stevenmoodyrealtor1@gmail.com" class="hover:text-white/80">stevenmoodyrealtor1@gmail.com</a>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                <span>3965 Kalakaua Pl. Princeville, HI 96722</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="bg-teal-700 p-8 sm:p-12">
+          <form class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <input type="text" placeholder="Name" class="sm:col-span-1 bg-white/10 border border-white/30 px-4 py-3 text-sm text-white placeholder-white/60 focus:outline-none focus:border-white transition" />
+            <input type="email" placeholder="Email" class="sm:col-span-1 bg-white/10 border border-white/30 px-4 py-3 text-sm text-white placeholder-white/60 focus:outline-none focus:border-white transition" />
+            <input type="tel" placeholder="Phone" class="sm:col-span-2 bg-white/10 border border-white/30 px-4 py-3 text-sm text-white placeholder-white/60 focus:outline-none focus:border-white transition" />
+            <textarea rows="6" placeholder="How can Steven help?" class="sm:col-span-2 bg-white/10 border border-white/30 px-4 py-3 text-sm text-white placeholder-white/60 focus:outline-none focus:border-white transition"></textarea>
+            <button type="submit" class="sm:col-span-2 bg-white text-teal-700 hover:bg-slate-100 text-xs font-semibold tracking-[0.2em] px-8 py-4 transition">
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="bg-slate-50 text-slate-800 py-20">
+    <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center">
+      <p class="text-[11px] font-semibold tracking-[0.3em] text-teal-700">NEWSLETTER</p>
+      <h2 class="font-serif text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] tracking-[0.08em] text-slate-900 mt-3">STAY UPDATED WITH EXCLUSIVE LISTINGS</h2>
+      <p class="mt-4 text-base sm:text-lg text-slate-600">
+        Be the first to know about new listings, market updates, and exclusive opportunities.
+      </p>
+
+      <form class="mt-9 flex flex-col sm:flex-row items-stretch justify-center gap-3">
+        <input type="text" name="name" placeholder="Name"
+               class="rounded-full border border-slate-300 bg-white px-6 py-3.5 text-slate-800 placeholder-slate-500 text-sm focus:outline-none focus:border-teal-600 transition" />
+        <input type="email" name="email" placeholder="Email"
+               class="rounded-full border border-slate-300 bg-white px-6 py-3.5 text-slate-800 placeholder-slate-500 text-sm focus:outline-none focus:border-teal-600 transition" />
+        <button type="submit"
+                class="shrink-0 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold tracking-[0.2em] px-9 py-3.5 rounded-full transition">
+          SUBSCRIBE
+        </button>
+      </form>
+
+      <label class="mt-5 flex items-start gap-3 max-w-2xl mx-auto text-left text-xs leading-relaxed text-slate-500">
+        <input type="checkbox" class="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 text-teal-700 focus:ring-teal-600" />
+        <span>
+          I agree to be contacted by Steven Moody via call, email, and text for real estate services. To opt out, reply 'STOP' at any time or reply 'HELP' for assistance. You can also click the unsubscribe link in any email. Message and data rates may apply. Message frequency may vary. <a href="#" class="underline hover:text-teal-700">Privacy Policy</a>.
+        </span>
+      </label>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-white border-t border-slate-100 text-slate-800 pt-16 pb-8">
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-2 md:grid-cols-12 gap-8">
+      <!-- Brand + contact -->
+      <div class="col-span-2 md:col-span-4">
+        <div class="flex flex-col leading-none mb-6">
+          <svg class="w-9 h-6 mb-1 text-teal-500" viewBox="0 0 64 40" fill="currentColor"><path d="M30 38c0-9 1-18 3-26-5 3-9 7-12 12 4-1 7-1 9 0-6 2-11 6-15 12 6-3 11-4 15-3-2 2-3 4-4 6 3-3 7-5 11-6-1 2-2 4-2 5h2c0-10 2-20 6-29-4 2-8 5-11 9 3-1 5-1 7 0-4 2-8 5-11 9 4-2 8-3 11-2z"/></svg>
+          <span class="font-semibold tracking-[0.18em] text-slate-800 text-sm">STEVEN MOODY</span>
+          <span class="text-[7px] tracking-[0.35em] text-slate-600 mt-0.5">EXCLUSIVE BUYERS AGENT</span>
+        </div>
+        <p class="font-serif text-2xl text-slate-800">Steven Moody</p>
+        <ul class="mt-5 space-y-3 text-sm">
+          <li class="flex items-center gap-2"><svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg> <a href="tel:8086348108" class="hover:text-teal-700">8086348108</a></li>
+          <li class="flex items-center gap-2"><svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 8v8a2 2 0 002 2h14a2 2 0 002-2V8M3 8a2 2 0 012-2h14a2 2 0 012 2"/></svg> <a href="mailto:stevenmoodyrealtor1@gmail.com" class="hover:text-teal-700">stevenmoodyrealtor1@gmail.com</a></li>
+          <li class="flex items-center gap-2"><svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg> 3965 Kalakaua Pl. Princeville, HI 96722</li>
+        </ul>
+      </div>
+
+      <!-- SEARCH -->
+      <div class="md:col-span-2">
+        <h4 class="text-xs font-semibold tracking-[0.2em] text-slate-800 mb-4">SEARCH</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#" class="hover:text-teal-700">Advanced Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">Map Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">Condo Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">Zip Code Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">MLS # Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">Sold Search</a></li>
+          <li><a href="#" class="hover:text-teal-700">Address Search</a></li>
+        </ul>
+      </div>
+
+      <!-- RESOURCES -->
+      <div class="md:col-span-2">
+        <h4 class="text-xs font-semibold tracking-[0.2em] text-slate-800 mb-4">RESOURCES</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#" class="hover:text-teal-700">Buying</a></li>
+          <li><a href="#" class="hover:text-teal-700">Selling</a></li>
+          <li><a href="#" class="hover:text-teal-700">Market Reports</a></li>
+          <li><a href="#" class="hover:text-teal-700">Home Value</a></li>
+        </ul>
+      </div>
+
+      <!-- ABOUT -->
+      <div class="md:col-span-2">
+        <h4 class="text-xs font-semibold tracking-[0.2em] text-slate-800 mb-4">ABOUT</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#" class="hover:text-teal-700">Meet Steven</a></li>
+          <li><a href="#" class="hover:text-teal-700">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <!-- Badges + copyright -->
+      <div class="col-span-2 md:col-span-2 md:text-right">
+        <div class="flex md:justify-end items-center gap-2 mb-3 text-slate-600">
+          <span class="grid place-items-center w-9 h-9 border border-slate-300 text-[9px] font-bold leading-none">R<br/>MLS</span>
+          <svg class="w-8 h-8 text-slate-600" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10h14V10"/><path stroke-linecap="round" d="M9 21v-6h6v6"/></svg>
+        </div>
+        <p class="text-xs text-slate-600">2025 All Rights Reserved | <a href="#" class="hover:text-teal-700">Privacy Policy</a></p>
+      </div>
+    </div>
+
+    <!-- Bottom strip -->
+    <div class="max-w-[1280px] mx-auto px-6 lg:px-8 mt-12 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs text-slate-600">
+      <span class="flex items-center gap-1.5">IDX Site Powered by
+        <span class="font-bold"><span class="text-slate-700">Real</span><span class="text-teal-700">Geeks</span></span>
+      </span>
+      <a href="#" class="hover:text-teal-700">Accessibility</a>
+      <a href="#" class="hover:text-teal-700">Terms</a>
+      <a href="#" class="hover:text-teal-700">Privacy</a>
+    </div>
+  </footer>
+
+  <!-- Floating contact actions -->
+  <div class="fixed bottom-6 left-6 z-50 flex flex-col gap-3">
+    <a href="https://wa.me/18086348108?text=Hi%20Steven%2C%20I'd%20like%20to%20chat%20about%20buying%20a%20home%20in%20Hawaii." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+       class="grid place-items-center w-12 h-12 rounded-full bg-[#25D366] text-white shadow-lg hover:scale-110 transition-transform">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.13h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.18 8.18 0 01-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 015.82 2.42 8.18 8.18 0 012.41 5.82c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+    </a>
+    <a href="https://calendly.com/" target="_blank" rel="noopener" aria-label="Book a call"
+       class="grid place-items-center w-12 h-12 rounded-full bg-teal-700 hover:bg-teal-800 text-white shadow-lg hover:scale-110 transition-transform">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 9h18M4.5 5.25h15A1.5 1.5 0 0121 6.75v12A1.5 1.5 0 0119.5 20.25h-15A1.5 1.5 0 013 18.75v-12a1.5 1.5 0 011.5-1.5z"/></svg>
+    </a>
+  </div>
+
+  <!-- Back to top -->
+  <button id="toTop" aria-label="Back to top"
+          class="fixed bottom-6 right-6 z-50 grid place-items-center w-12 h-12 rounded-full bg-teal-700 hover:bg-teal-800 text-white shadow-lg opacity-0 invisible transition-all duration-300">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/></svg>
+  </button>
+
+  <script>
+    // ===== Mobile navigation toggle =====
+    (function () {
+      var btn = document.getElementById('menuBtn');
+      var menu = document.getElementById('mobileMenu');
+      if (!btn || !menu) return;
+
+      function setOpen(open) {
+        menu.classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      btn.addEventListener('click', function () {
+        setOpen(menu.classList.contains('hidden'));
+      });
+
+      // Close when a link is tapped
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { setOpen(false); });
+      });
+
+      // Close on Escape (keyboard accessibility)
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setOpen(false);
+      });
+
+      // Reset menu state when resizing up to desktop
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 768) setOpen(false);
+      });
+    })();
+
+    // ===== Hero search tabs =====
+    (function () {
+      var tablist = document.querySelector('[role="tablist"]');
+      var input = document.querySelector('form input[name="q"]');
+      if (!tablist || !input) return;
+
+      var placeholders = {
+        BUY: 'Search address or city',
+        RENT: 'Search rentals by address or city',
+        SELL: 'Enter your address for a selling estimate',
+        'HOME VALUE': 'Enter your address to get a home value'
+      };
+      var activeCls = ['text-white', 'after:absolute', 'after:left-0', 'after:-bottom-px',
+                       'after:h-[2px]', 'after:w-7', 'after:bg-white', 'relative'];
+      var idleCls = ['text-white/90', 'hover:text-white', 'transition'];
+
+      tablist.querySelectorAll('[role="tab"]').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tablist.querySelectorAll('[role="tab"]').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            activeCls.forEach(function (c) { t.classList.remove(c); });
+            idleCls.forEach(function (c) { t.classList.add(c); });
+          });
+          tab.setAttribute('aria-selected', 'true');
+          idleCls.forEach(function (c) { tab.classList.remove(c); });
+          activeCls.forEach(function (c) { tab.classList.add(c); });
+
+          var label = tab.textContent.trim();
+          if (placeholders[label]) input.placeholder = placeholders[label];
+        });
+      });
+    })();
+
+    // ===== Mortgage calculator =====
+    (function () {
+      var price = document.getElementById('mc-price');
+      var down = document.getElementById('mc-down');
+      var rate = document.getElementById('mc-rate');
+      var term = document.getElementById('mc-term');
+      var out = document.getElementById('mc-result');
+      if (!price || !out) return;
+
+      function fmt(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+
+      function calc() {
+        var P = parseFloat(price.value) || 0;
+        var D = parseFloat(down.value) || 0;
+        var r = (parseFloat(rate.value) || 0) / 100 / 12;
+        var n = (parseFloat(term.value) || 0) * 12;
+        var loan = Math.max(P - D, 0);
+        var m = r > 0 ? loan * r / (1 - Math.pow(1 + r, -n)) : (n > 0 ? loan / n : 0);
+        out.textContent = (isFinite(m) && m > 0) ? fmt(m) : '$0';
+      }
+
+      [price, down, rate, term].forEach(function (el) {
+        if (el) el.addEventListener('input', calc);
+      });
+      calc();
+    })();
+
+    // ===== FAQ accordion =====
+    (function () {
+      document.querySelectorAll('[data-faq]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var panel = btn.nextElementSibling;
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+          if (panel) panel.classList.toggle('hidden', open);
+          var icon = btn.querySelector('[data-faq-icon]');
+          if (icon) icon.classList.toggle('rotate-45', !open);
+        });
+      });
+    })();
+
+    // ===== Sticky header (solid teal on scroll — Tailwind utilities) =====
+    (function () {
+      var header = document.getElementById('siteHeader');
+      if (!header) return;
+      function onScroll() {
+        var solid = window.scrollY > 40;
+        header.classList.toggle('bg-teal-700', solid);
+        header.classList.toggle('shadow-lg', solid);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    // ===== Scroll reveal animations (Tailwind utilities) =====
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.remove('opacity-0', 'translate-y-6');
+            e.target.classList.add('opacity-100', 'translate-y-0');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      document.querySelectorAll('section').forEach(function (sec) {
+        if (sec.id === 'home') return; // skip hero
+        Array.prototype.forEach.call(sec.children, function (child) {
+          if (child.tagName === 'DIV'
+              && !child.classList.contains('absolute')
+              && !child.classList.contains('marquee-track')) {
+            child.classList.add('opacity-0', 'translate-y-6', 'transition-all', 'duration-700', 'ease-out');
+            io.observe(child);
+          }
+        });
+      });
+    })();
+
+    // ===== Back to top (Tailwind utilities) =====
+    (function () {
+      var btn = document.getElementById('toTop');
+      if (!btn) return;
+      function onScroll() {
+        var show = window.scrollY > 600;
+        btn.classList.toggle('opacity-0', !show);
+        btn.classList.toggle('invisible', !show);
+        btn.classList.toggle('opacity-100', show);
+        btn.classList.toggle('visible', show);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      onScroll();
+    })();
+
+    // ===== Save / favorite hearts (localStorage) =====
+    (function () {
+      var KEY = 'sm_saved';
+      var saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+      document.querySelectorAll('button[aria-label="Save"]').forEach(function (btn, i) {
+        var card = btn.closest('article');
+        var label = card && card.querySelector('.text-teal-700');
+        var id = label ? label.textContent.trim() : 'item-' + i;
+        var svg = btn.querySelector('svg');
+        function render() {
+          var on = saved.indexOf(id) !== -1;
+          if (svg) svg.setAttribute('fill', on ? 'currentColor' : 'none');
+          btn.classList.toggle('text-teal-700', on);
+          btn.classList.toggle('text-slate-400', !on);
+        }
+        btn.addEventListener('click', function () {
+          var idx = saved.indexOf(id);
+          if (idx === -1) saved.push(id); else saved.splice(idx, 1);
+          localStorage.setItem(KEY, JSON.stringify(saved));
+          render();
+        });
+        render();
+      });
+    })();
+
+    // ===== Testimonials slider =====
+    (function () {
+      var quoteEl = document.getElementById('tQuote');
+      var authorEl = document.getElementById('tAuthor');
+      var prev = document.getElementById('tPrev');
+      var next = document.getElementById('tNext');
+      if (!quoteEl || !authorEl) return;
+      var items = [
+        { q: "My wife and I had thought about moving to Hawaii for many years. We were always disappointed in what we could afford — until Steven sent a video of a property that took my breath away. He urged me to make an offer sight unseen, and it was the best decision we made.", a: "– Ben & Kayleeta" },
+        { q: "Steven's knowledge of all three islands is unmatched. He found us a home on the Big Island when we were only looking at Kauai — and it turned out to be exactly what we needed. Patient, honest, and always in our corner.", a: "– Mark & Lia" },
+        { q: "As first-time buyers from the mainland, we were nervous about the process. Steven walked us through every step, negotiated hard, and got us a price we didn't think was possible. We can't recommend him enough.", a: "– The Hendersons" }
+      ];
+      var i = 0;
+      quoteEl.style.transition = 'opacity .3s ease';
+      function show(n) {
+        i = (n + items.length) % items.length;
+        quoteEl.style.opacity = 0;
+        setTimeout(function () {
+          quoteEl.textContent = items[i].q;
+          authorEl.textContent = items[i].a;
+          quoteEl.style.opacity = 1;
+        }, 150);
+      }
+      if (prev) prev.addEventListener('click', function () { show(i - 1); });
+      if (next) next.addEventListener('click', function () { show(i + 1); });
+    })();
+
+    // ===== Featured Properties carousel =====
+    (function () {
+      var track = document.getElementById('propTrack');
+      var prev = document.getElementById('propPrev');
+      var next = document.getElementById('propNext');
+      if (!track) return;
+      function step() { return track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width + 24 : 320; }
+      if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      if (next) next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    })();
+
+    // ===== Forms: graceful submit (no backend yet) =====
+    (function () {
+      document.querySelectorAll('form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var onTeal = !!form.closest('.bg-teal-700');
+          var prev = form.parentNode.querySelector('.form-msg');
+          if (prev) prev.remove();
+          var msg = document.createElement('p');
+          msg.className = 'form-msg mt-4 text-sm font-semibold ' + (onTeal ? 'text-white' : 'text-teal-700');
+          var hasAddress = form.querySelector('[name="address"], [name="q"]');
+          msg.textContent = hasAddress
+            ? '✓ Got it! Steven will send matching listings shortly.'
+            : '✓ Thank you! Steven will be in touch shortly.';
+          form.insertAdjacentElement('afterend', msg);
+          form.reset();
+        });
+      });
+    })();
+  </script>
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
+
+</body>
+</html>
